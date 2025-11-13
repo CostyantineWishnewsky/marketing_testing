@@ -1,0 +1,39 @@
+.header{
+    max-width: 100%;
+    height: 2rem;
+    background: linear-gradient(90deg,#23B5D3,#EA526F);
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    padding: 0.625rem 1rem 0.625rem 1rem;
+}
+
+.header-link{
+    padding: 0rem 0rem;
+}
+
+.header-logo{
+    width: 2rem;
+    height: 2rem;
+}
+
+@media (min-width:768px) {
+    .header{
+        height: 3rem;
+        padding: 1rem 2rem 1rem 2rem;
+
+    }
+    .header-logo{
+        width: 3rem;
+        height: 3rem;
+    }
+}
+@media (min-width:1024px) {
+    .header{
+        height:5.125rem;
+    }
+    .header-logo{
+        width: fit-content;
+        height: fit-content;
+    }
+}

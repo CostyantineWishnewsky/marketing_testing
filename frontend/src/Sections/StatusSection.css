@@ -1,0 +1,51 @@
+
+
+.status-section{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+
+    font-family: 'Goldman-Regular',sans-serif;
+
+    background: #FDFFFC;
+    color: #020100;
+    
+}
+
+
+.status-section-title{
+    font-size: 1.5rem;
+}
+
+.status-section-subtitle{
+    font-size: 1.25rem;
+}
+
+
+
+
+.status-section-button{
+    text-decoration: none;
+    background: #EA526F;
+    border-radius: 1rem;
+    padding: 0.5rem 1rem 0.5rem 1rem;
+    color: #FDFFFC;
+}
+
+@media (min-width:768px) {
+    .status-section{
+        gap: 1rem;
+        padding: 1.5rem 3rem 1.5rem 3rem;
+    }
+    
+}
+@media (min-width:1024px) {
+    .status-section{
+        gap: 1.5rem;
+        padding: 2rem 8rem 2rem 8rem;
+    }
+}

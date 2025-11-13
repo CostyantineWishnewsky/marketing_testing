@@ -1,0 +1,50 @@
+.slidder{
+    width: 100%;
+    height: 100%;
+    padding: 0rem 1rem 0rem 0rem;
+    
+    /* TODO remove background url and change with useEffect */
+    background: url('../assets/hero-slidder-images/slide1.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    
+
+    display: flex;
+    justify-content: right;
+    align-items: center;
+}
+
+
+.slidder-buttons{
+    width: fit-content;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.slidder-button{
+    width: 1.5rem;
+    height: 1.5rem;
+    
+    background: #23B5D3;
+    border-radius: 50%;
+  
+    border: none;
+    /* #020100 */
+    box-shadow: 0rem 0.25rem 0.25rem rgb(2, 1, 0,25%);
+
+}
+
+.slidder-button-active{
+    width: 1.5rem;
+    height: 1.5rem;
+
+    background: #020100;
+    border-radius: 50%;
+    border: none;
+
+    box-shadow: 0rem 0.25rem 0.25rem rgb(2, 1, 0,25%);
+}

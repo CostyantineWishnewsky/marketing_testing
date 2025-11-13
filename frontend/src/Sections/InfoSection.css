@@ -1,0 +1,42 @@
+
+.info-section{
+    padding: 1rem 1rem 1rem 1rem;
+    font-family: 'Goldman-Regular',sans-serif;
+}
+
+.info-section-title{
+    display: flex;
+    justify-content: center;
+    /* font-size: 24px; */
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.info-section-text{
+    font-size: 1.25rem;
+}
+
+@media (min-width:768px) {
+    .info-section{
+        padding: 1.5rem 3rem 1.5rem 3rem;
+    }
+
+    .info-section-title{
+        font-size: 2rem;
+    }
+
+    .info-section-text{
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+    }
+}
+@media (min-width:1024px) {
+    .info-section{
+        padding: 2rem 8rem 2rem 8rem;
+    }
+
+    .info-section-text{
+        gap: 4rem;
+    }
+}
